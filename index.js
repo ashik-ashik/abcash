@@ -5,7 +5,7 @@ const objectId = require("mongodb").ObjectId;
 require("dotenv").config();
 app.use(cors());
 app.use(express.json());
-const port = process.env.PORT || 5001;
+const port = process.env.PORT || 5121;
 
 
 const { MongoClient, ServerApiVersion, ObjectId } = require('mongodb');
@@ -57,3 +57,4 @@ app.listen(port, ()=> {
   console.log("Time Line is running!");
 
 })
+
